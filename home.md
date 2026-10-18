@@ -3,23 +3,23 @@
 Los elementos trabajos son los siguientes:  
   
 **Hito 1**
-* [Objetivos y criterios de exito](Objetivos y criterios de exito)
+* [[Objetivos y criterios de exito]]
 
-* [Actores relevantes y Diagrama de contexto](home/{Actores-relevantes-y-Diagrama-de-contexto})
+* [[Actores relevantes y Diagrama de contexto]]
 
-* [Modelo de dominio](home/{Modelo-de-dominio})
+* [[Modelo de dominio]]
 
-* [Evidencia Del Proyecto Base](home/{Evidencia-del-Proyecto-base})
+* [[Evidencia Del Proyecto Base]]
 
 **Hito 2**
-* [Incorporación de Observaciones Previas](home/{Incorporación-de-observaciones-Previas})
+* [[Incorporación de Observaciones Previas]]
 
-* [Roles de Usuario](home/Roles-de-Usuario)
+* [[Roles de Usuario]]
 
-* [Funcionalidades Principales](home/{Funcionalidades-principales})
+* [[Funcionalidades Principales]]
 
-* [Historias de Usuario](home/Historias-de-usuario)
+* [[Historias de Usuario]]
 
-* [Matriz valor/esfuerzo y Mapa de Historias](home/matriz-valor-esfuerzo-y-mapa-de-historias)
+* [[Matriz valor/esfuerzo y Mapa de Historias]]
 
-* [Diagramas de Comportamiento](home/{Diagramas-de-comportamiento})
+* [[Diagramas de Comportamiento]]
