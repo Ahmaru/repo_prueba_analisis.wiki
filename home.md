@@ -3,7 +3,7 @@
 Los elementos trabajos son los siguientes:  
   
 **Hito 1**
-* [Objetivos y criterios de exito](home/{objetivos})
+* [Objetivos y criterios de exito](Objetivos y criterios de exito)
 
 * [Actores relevantes y Diagrama de contexto](home/{Actores-relevantes-y-Diagrama-de-contexto})
 
