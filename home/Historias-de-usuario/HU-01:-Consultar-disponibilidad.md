@@ -1,6 +1,3 @@
----
-title: 'HU 01: Consultar disponibilidad de canchas y materiales | F-01'
----
 
 Como alumno, quiero consultar los bloques de horarios y los recursos (canchas y/o materiales) disponibles para una fecha y hora especifica, para planificar una solicitud de reserva sin que hayan topes de horario o falta de materiales.
 
