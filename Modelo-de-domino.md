@@ -1,7 +1,3 @@
----
-title: Modelo de domino
----
-
 
 
 # Modelo de dominio
