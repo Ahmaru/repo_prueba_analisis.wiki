@@ -1,14 +1,3 @@
----
-title: Matriz valor/esfuerzo y mapa de historias
----
-
-
-
-
-
-
-
-
 
 ## 1. Matriz valor/esfuerzo:
 
