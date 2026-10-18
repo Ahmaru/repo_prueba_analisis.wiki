@@ -1,6 +1,3 @@
----
-title: Incorporación de observaciones Previas
----
 
 
 | observación | autor | solución | enlace |
