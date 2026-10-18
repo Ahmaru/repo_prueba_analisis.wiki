@@ -1,6 +1,3 @@
----
-title: Actores relevantes y Diagrama de contexto
----
 
 
 **Lista de actores**
