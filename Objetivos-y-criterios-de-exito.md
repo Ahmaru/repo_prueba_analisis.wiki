@@ -1,6 +1,4 @@
----
-title: Objetivos y criterios de exito
----
+
 ## Objetivo principal
 
 El objetivo principal es reducir la perdida de material del DEFIDER, evitar la friccion en la reserva de canchas y optimizar el uso de las canchas para cada sede.
