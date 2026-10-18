@@ -1,6 +1,4 @@
----
-title: 'HU 02: Reservar cancha o material para uso individual | F-01'
----
+
 Como usuario consumidor (Alumno), quiero reservar una cancha o material del DEFIDER en un bloque horario disponible, para asegurar su uso sin tener que gestionarlo presencialmente.
 
 **Criterios de aceptación:**
